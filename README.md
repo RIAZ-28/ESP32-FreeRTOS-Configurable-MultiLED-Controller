@@ -216,5 +216,8 @@ The redesign also demonstrated the benefits of:
 
 ## Demo
 
-[Short clip: three LEDs blinking at different configured durations, UART commands
-'1'/'0'/'b', and button pause behavior]
+<a href="https://github.com/RIAZ-28/ESP32-FreeRTOS-Configurable-MultiLED-Controller/issues/1">
+  <img src="configurable_media/circuit.jpeg" width="450">
+</a>
+
+Click the image above to watch the demo video.
